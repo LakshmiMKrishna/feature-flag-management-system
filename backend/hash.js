@@ -1,0 +1,14 @@
+const bcrypt = require("bcryptjs");
+
+async function hashPassword() {
+
+  const hashedPassword = await bcrypt.hash(
+    "Admin@123",
+    10
+  );
+
+  console.log(hashedPassword);
+
+}
+
+hashPassword();
